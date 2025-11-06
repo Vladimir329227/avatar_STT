@@ -1,0 +1,6 @@
+openai-whisper==20250625
+SpeechRecognition==3.14.3
+numpy==2.3.4
+scipy==1.16.2
+PyAudio==0.2.14
+
